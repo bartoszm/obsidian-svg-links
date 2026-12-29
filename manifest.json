@@ -1,0 +1,10 @@
+{
+	"id": "svg-links",
+	"name": "SVG Links",
+	"version": "1.0.0",
+	"minAppVersion": "1.16.0",
+	"description": "Open notes and web pages by clicking linked shapes inside embedded SVG images, in Reading view, Live Preview and the image zoom view.",
+	"author": "Bartosz Michalik",
+	"authorUrl": "https://github.com/bartoszm",
+	"isDesktopOnly": false
+}

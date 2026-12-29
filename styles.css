@@ -1,0 +1,46 @@
+img.svg-links-over {
+	cursor: pointer;
+}
+
+.svg-links-highlight {
+	display: none;
+	position: fixed;
+	left: var(--svg-links-left);
+	top: var(--svg-links-top);
+	width: var(--svg-links-width);
+	height: var(--svg-links-height);
+	z-index: var(--layer-tooltip);
+	pointer-events: none;
+	border-radius: var(--radius-s);
+	outline: 2px solid var(--interactive-accent);
+	background-color: hsla(var(--interactive-accent-hsl), 0.1);
+}
+
+.svg-links-highlight.is-visible {
+	display: block;
+}
+
+.svg-links-label {
+	position: absolute;
+	top: calc(100% + var(--size-4-1));
+	left: 0;
+	padding: var(--size-2-1) var(--size-4-2);
+	border-radius: var(--radius-s);
+	white-space: nowrap;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-normal);
+	background-color: var(--background-secondary);
+	box-shadow: var(--shadow-s);
+}
+
+/* Off screen, but laid out, so that link positions can be measured. */
+.svg-links-measure {
+	position: fixed;
+	left: -20000px;
+	top: 0;
+	width: 1000px;
+	height: 1000px;
+	border: 0;
+	visibility: hidden;
+	pointer-events: none;
+}

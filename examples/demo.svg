@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" font-family="system-ui, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="760" height="250" fill="#ffffff"/>
+  <text x="30" y="38" font-size="20" font-weight="700" fill="#0f172a">Baking bread</text>
+  <g stroke="#64748b" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M192,125 H226"/><path d="M372,125 H406"/><path d="M552,125 H586"/>
+  </g>
+  <g font-size="16" font-weight="600" text-anchor="middle" fill="#0f172a">
+    <a href="Sourdough%20starter">
+      <rect x="40" y="85" width="150" height="80" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+      <text x="115" y="130">Starter</text>
+    </a>
+    <a href="Bread%20dough#Kneading">
+      <rect x="230" y="85" width="140" height="80" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+      <text x="300" y="130">Knead</text>
+    </a>
+    <a href="Bread%20dough#Proofing">
+      <rect x="410" y="85" width="140" height="80" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+      <text x="480" y="130">Proof</text>
+    </a>
+    <a href="https://en.wikipedia.org/wiki/Baking">
+      <rect x="590" y="85" width="130" height="80" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+      <text x="655" y="130">Bake</text>
+    </a>
+  </g>
+  <text x="30" y="215" font-size="14" fill="#64748b">Every box is a link: three open notes, the last one opens a web page.</text>
+</svg>
