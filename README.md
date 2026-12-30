@@ -6,7 +6,22 @@ Obsidian shows `![[diagram.svg]]` as a plain image, so links inside the file do 
 
 ![A diagram with four linked boxes; the box under the pointer is outlined and shows the name of its note](./examples/screenshot.png)
 
-## Use it
+## Installation
+
+**From the community directory** (once the plugin is listed):
+
+1. In Obsidian, open **Settings → Community plugins** and turn on community plugins if they are off.
+2. Select **Browse**, search for **SVG Links**, then select **Install** and **Enable**.
+
+**Manually:**
+
+1. Download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/bartoszm/obsidian-svg-links/releases/latest).
+2. Put them in the folder `.obsidian/plugins/svg-links/` of your vault. Create the folder if it does not exist.
+3. Restart Obsidian and enable **SVG Links** in **Settings → Community plugins**.
+
+The plugin needs Obsidian 1.16.0 or later. It has no settings.
+
+## Usage
 
 1. Wrap a shape of the SVG in an `<a>` element, in a text editor or with the link feature of your drawing tool:
 
